@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f7ff"><title>物理星球大冒险 · 八年级上册</title>
+<meta name="description" content="机械运动、声现象、物态变化，四关共 72 道题。点开就能玩，答错可以重练。">
+<meta property="og:title" content="物理星球大冒险 · 八年级上册">
+<meta property="og:description" content="挑战四颗星球，收集 72 颗星。任选自由练习或 5 分钟限时挑战。">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{--ink:#1b2348;--sub:#657194;--c:#5547db;--edge:#dfe4f5;--gold:#ffda50;--soft:#f1f2fc;--green:#087b57;--red:#b93843;--font:ui-rounded,'SF Pro Rounded','PingFang SC','Microsoft YaHei',system-ui,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{min-height:100%;background:#f6f8ff}body{margin:0;color:var(--ink);font:500 16px/1.55 var(--font);background:radial-gradient(#dfe4f688 1.1px,transparent 1.2px) 50% 1px/20px 20px;min-height:100vh;overflow-x:hidden}
+button,input{font:inherit;color:inherit}button{position:relative;cursor:pointer;touch-action:manipulation;border:0;background:none;padding:0;transition:transform .16s ease,box-shadow .16s,background-color .16s;font-weight:700;line-height:1.35;user-select:none}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #9587ff;outline-offset:3px}button:disabled{cursor:default}button:not(:disabled):active{transform:translateY(3px);box-shadow:none}
+h1,h2,h3,p,figure{margin:0}b,strong,h1,h2,h3{font-weight:850}svg{display:block;overflow:visible}svg:not(.art){flex:none}.icon{width:1.25em;height:1.25em;vertical-align:middle}
+.row,.center,.chip,.btn,.switch,.logo,.iconbtn,.actions,.stat,.section-title,.pill{display:flex;align-items:center;gap:9px}.center,.btn,.chip,.iconbtn,.pill{justify-content:center}.between{justify-content:space-between}.wrap{width:min(1096px,91%);margin:auto}
+nav{background:#fff;border-bottom:1px solid #e8ebf7}nav>.wrap{min-height:76px}.logo{font-size:23px;letter-spacing:.3px;font-weight:900;gap:9px}.logo svg{width:48px;height:45px}.logo em{font-style:normal;color:#514adb}
+.subtitle{border-left:1.5px solid #d9dfee;padding-left:18px;margin-left:10px;font-size:14px;font-weight:600;color:var(--sub)}.stat{font:bold 19px/1.3 var(--font);gap:6px;white-space:nowrap;font-variant-numeric:tabular-nums}.stat span{color:var(--sub);font-size:15px;font-weight:600}.stat svg{width:27px;height:27px}.chip,.iconbtn,.softbtn{background:#fff;border:1.5px solid var(--edge);box-shadow:0 2px 1px #202a660b}.chip,.iconbtn{height:41px;border-radius:14px;font-size:15px}.iconbtn{width:41px;border-radius:50%}.iconbtn svg{width:21px;height:21px}.chip{padding:0 14px;gap:7px}.count{background:#efedff;color:var(--c);padding:2px 7px;font-size:13px;border-radius:9px}.actions{gap:12px}.actions .stat{margin-right:9px}
+.hero{isolation:isolate;position:relative;margin:27px auto 0;overflow:hidden;min-height:294px;display:flex;align-items:center;border-radius:30px;color:white;background:radial-gradient(ellipse 65% 130% at 78% 110%,#8c83ff 0%,#4f50d3 45%,transparent 81%),linear-gradient(113deg,#151b56,#2c2c87 57%,#4941bb);box-shadow:0 6px 0 #d9dcf4}
+.hero>.art,.scene>.art,.chart>.art{width:100%;height:100%;position:absolute;inset:0;z-index:-1;pointer-events:none}.hero>.pilot{z-index:-1;position:absolute;right:2%;height:100%;width:53%;top:0;pointer-events:none}
+.heroText{padding:35px 0 37px 5.1%;z-index:1}.hero h1{font-size:clamp(38px,4.38vw,56px);line-height:1.3;letter-spacing:1.3px;color:#fff;font-weight:950;-webkit-text-stroke:1.4px;text-shadow:0 5px #15144999;white-space:nowrap}.hero h1 span{color:#ffdf57}
+.strap{font-size:17px;margin:13px 0 29px;display:flex;align-items:center;gap:14px;color:#f4f3ff;font-weight:600}.strap i{height:4px;width:4px;border-radius:50%;background:#b8baf7}
+.btn{border-radius:16px;min-height:50px;padding:0 22px;font-size:16px;letter-spacing:.25px}.primary{background:linear-gradient(#ffe574,#ffd13d);color:#2c2346;box-shadow:0 5px 0 #e59924,0 9px 18px #24115921;border-top:2px solid #fff5b9;font-weight:850}.purple{color:white;background:#5d51e5;box-shadow:0 4px #4033b4}.btn:disabled{filter:grayscale(.6);opacity:.5;box-shadow:none}
+.launch{min-width:196px;font-size:20px;min-height:54px;gap:12px;box-shadow:0 5px #e79627,0 11px 20px #1213385c;border-radius:18px}.launch .icon{width:21px}.startline{gap:20px}.startline span{font-size:14px;color:#dddfff}
+.section{margin:37px 0 19px}.section-title{font-size:23px;gap:10px}.section-title svg{color:var(--c);width:28px;height:28px}
+.switch{background:#e9ecf8;padding:4px;border:1px solid #e2e6f6;gap:2px;border-radius:15px}.switch button{border-radius:11px;font-size:14px;display:flex;gap:6px;align-items:center;justify-content:center;color:#606a89;padding:9px 16px;white-space:nowrap}.switch button[aria-pressed=true]{background:white;box-shadow:0 2px 6px #3032721a;color:var(--c);font-weight:800}
+.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-bottom:8px}.level,.paper{background:#fff;border-radius:24px;box-shadow:0 4px 0 #dfe4f4,0 9px 18px #3549900b;border:1px solid var(--edge)}.level{display:block;overflow:hidden;text-align:left;width:100%;padding:6px;border-radius:25px}.scene{height:clamp(135px,12.6vw,162px);position:relative;isolation:isolate;background:var(--bg);overflow:hidden;border-radius:19px}.tag{position:absolute;left:10px;top:10px;padding:4px 10px 5px;border-radius:11px;background:#ffffffe6;font-size:13px;color:var(--tone);font-weight:800}.scene .orb{position:absolute;width:91%;height:96%;top:4%;left:5%;transition:transform .4s ease}.levelDesc{padding:16px 12px 15px}.levelDesc h3{font-size:20px;letter-spacing:.6px}.levelDesc small{display:block;color:var(--sub);font-size:13px;font-weight:550;margin-top:4px}.go{border-radius:50%;background:var(--bg);color:var(--tone);width:34px;height:34px;display:grid;place-items:center;flex-shrink:0}.meter{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;line-height:1;color:#535e81;font-variant-numeric:tabular-nums}.track{height:8px;flex:1;background:#edf0f8;border-radius:16px;overflow:hidden}.track i{height:100%;display:block;border-radius:12px;background:var(--fill)}.meter .icon{width:20px;height:20px}.best{gap:4px}
+.foot{font-size:13px;color:var(--sub);padding:23px 0 26px;gap:8px}.foot button{color:var(--c)}.warn{background:#fff3cf;padding:8px 12px;text-align:center;font-size:14px;color:#744410}
+@media(hover:hover){.level:hover,.choice:not(:disabled):hover{transform:translateY(-4px);box-shadow:0 6px 0 #d9def4,0 14px 21px #27398712}.level:hover .orb{transform:scale(1.08) rotate(-5deg)}.btn:not(:disabled):hover{filter:brightness(1.04);transform:translateY(-2px)}.iconbtn:hover,.chip:hover,.softbtn:hover{background:#f0f1ff;color:var(--c)}.choice:not(:disabled):hover{border-color:#aaa6f9}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes twinkle{0%,100%{opacity:.4}50%{opacity:1}}
+@keyframes appear{0%{transform:translateY(6px);opacity:.4}100%{transform:none;opacity:1}}
+@keyframes burst{from{transform:translate(0,0) rotate(0);opacity:1}to{transform:translate(var(--dx),var(--dy)) rotate(var(--angle));opacity:0}}
+.float{animation:bob 5s ease-in-out infinite}.sparkle{animation:twinkle 3s ease-in-out infinite}.pop{animation:appear .25s ease}.particle{position:fixed;pointer-events:none;z-index:40;animation:burst .9s ease-out forwards}
+
+.game{max-width:840px;padding:23px 0 40px}.back{color:#505d81;font-size:15px;display:flex;align-items:center;gap:4px;min-height:39px}.barTitle{margin-bottom:14px}.barTitle h2{font-size:20px}.barTitle b,.digits{font-variant-numeric:tabular-nums}.roundinfo{color:var(--sub);font-size:14px}.time{font:bold 18px/1.5 var(--font);padding:5px 13px;color:#4538bd;background:#e9e8ff;border-radius:14px}.time.low{color:#ad243b;background:#ffe5e7}
+.chart{background:linear-gradient(110deg,#191d56,#343190 70%,#514bd2);color:white;position:relative;isolation:isolate;overflow:hidden;border-radius:22px;padding:20px 26px 22px;display:flex;gap:21px}.leg{flex:1;min-width:0;position:relative}.leg .center{font-size:15px;color:#d5d3fa;font-weight:bold;gap:7px}.leg.on .center{color:#ffe370}.rung{display:flex;align-items:center;gap:5px;margin:15px 0 0}.rung i{height:9px;border-radius:10px;flex:1;background:#ffffff38;position:relative}.rung .ok{background:#ffdc54}.rung .err{background:#ff859d}.rung .here{background:#fff;box-shadow:0 0 6px #fff6}.rocket{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);filter:drop-shadow(1px 2px 2px #040839c9)}.rocket svg{width:36px;height:33px;animation:flight .34s ease-out}@keyframes flight{from{opacity:.3;transform:translateX(-16px)}to{transform:none;opacity:1}}
+.paper{margin-top:18px;padding:25px 34px 29px}.qhead{gap:14px}.eyebrow{color:var(--c);font-weight:750;font-size:15px}.qhead .switch button{padding:8px 13px}.qhead .switch{padding:3px}.question{font-size:clamp(21px,2.4vw,26px);font-weight:700;line-height:2.16;padding:27px 0 24px;min-height:134px;overflow-wrap:anywhere}.blank{display:inline-flex;vertical-align:middle;min-width:4.6em;max-width:95%;margin:2px 5px 4px;min-height:2.06em;border-radius:11px;align-items:center;justify-content:center;color:var(--c);background:#eff0ff;border:2px dashed #b8b9ec;padding:4px 13px;font-size:.88em;text-align:center;overflow-wrap:anywhere;line-height:1.4}.blank.active{border-color:var(--c);background:#e9e7ff}.blank.filled{border-style:solid}.blank.good{background:#e2f9f0;border:2px solid #80dbb9;color:var(--green)}.blank.bad{background:#ffebee;border:2px solid #ffa9b5;color:var(--red)}input.blank{width:7em;min-width:0;max-width:90%;font-weight:bold;outline-offset:0}input.blank::placeholder{color:#8085ac;font-size:.74em;font-weight:500}.blank .icon{margin-left:6px;width:1em}.choices{display:grid;grid-template-columns:1fr 1fr;gap:13px 16px}.choice{font-size:19px;gap:10px;border:2px solid #e0e4f3;box-shadow:0 3px #e7eaf6;min-height:63px;border-radius:16px;position:relative;padding:10px 43px;background:#fff;overflow-wrap:anywhere}.choice .key{position:absolute;left:12px;top:50%;transform:translateY(-50%);background:#eff1fa;color:#697296;font:bold 15px/28px var(--font);border-radius:9px;width:28px}.choice.selected{border-color:#675aea;background:#f1efff;box-shadow:0 3px #cdc9ff;color:#4639c7}.selected .key{background:#6053e0;color:white}.submit{margin-top:26px;gap:20px}.submit .btn{min-width:175px}.minor{color:#636d90;min-height:43px;font-weight:650;font-size:15px}.minor:hover{color:var(--c)}.hint{color:var(--sub);font-size:14px}.keys{display:flex;gap:7px;flex-wrap:wrap;margin:5px 0}.keys button{color:#453ac5;padding:5px 12px;background:#f0eeff;border-radius:9px;min-height:40px;border:1px solid #d8d7fa}
+.feedback{background:#edfaf4;color:var(--green);padding:18px 21px;border-radius:17px;line-height:1.7}.feedback.miss{background:#fff1f0;color:var(--red)}.feedback h3{font-size:18px;gap:6px}.feedback p{margin-top:6px;color:#35415e;font-size:16px;font-weight:500}.answers{margin:6px 0 0;font-weight:720;display:flex;flex-wrap:wrap;gap:8px 18px}.answers>span{display:inline-flex;align-items:center;gap:4px}.right{color:var(--green)}.wrong{color:var(--red)}
+dialog{width:min(480px,91vw);padding:26px;border:0;border-radius:24px;color:var(--ink);background:white;box-shadow:0 20px 80px #10143038;max-height:87dvh}dialog::backdrop{background:#11143693;backdrop-filter:blur(4px)}dialog h2{font-size:21px}dialog p{margin:14px 0;font-size:15px;color:#515c7c}dialog .btn{margin:16px 0 9px;width:100%}dialog .iconbtn{height:34px;width:34px}
+.report{max-width:740px;padding-bottom:48px}.report .paper{padding:31px 36px}.report-title{text-align:center}.report-title h1{font-size:27px}.bigscore{font-size:44px;font-weight:900;color:var(--c)}.bigscore svg{width:42px;height:42px}.bigscore small{font-size:.55em;color:var(--sub)}.breakdown{display:flex;gap:11px;padding:22px 0}.breakdown>div{flex:1;background:var(--soft);border-radius:15px;text-align:center;padding:13px 4px;color:#52618b;font-size:14px}.breakdown b{font-size:19px;color:var(--ink);display:block}.reportbuttons{display:flex;justify-content:center;gap:13px;margin:17px 0 6px;flex-wrap:wrap}.reportbuttons button{flex:auto;font-size:15px;padding:0 10px;min-width:115px}.missed{margin-top:22px}.missed summary{cursor:pointer;color:var(--c);font-size:16px;font-weight:bold;padding:10px 0}.reviewrow{padding:15px 0;border-top:1px solid #e6e8f3;font-size:16px}.reviewrow p{margin:5px 0;overflow-wrap:anywhere}.reviewrow small{color:var(--sub)}.reviewrow .answerline{color:var(--green);font-weight:bold}.reviewlist .reviewrow button{margin-left:9px;flex:none}.reviewlist h1{font-size:22px}.reviewlist h2{font-size:18px}.reviewlist>.row{margin:0 0 20px}.empty{padding:22px 0;text-align:center}.empty>svg{width:72px;height:72px;margin:0 auto 15px}.empty p{margin:8px auto 20px;color:var(--sub)}
+@media(max-width:910px){
+ .wrap{width:93%}.hero{min-height:252px}.heroText{padding-left:4.5%}.hero>.pilot{right:0}.levels{gap:12px}.levelDesc{padding:12px 7px 13px}.levelDesc h3{font-size:18px}.levelDesc small{font-size:12px}.strap{font-size:15px;gap:10px;margin-bottom:25px}.launch{min-height:49px;min-width:161px;font-size:18px}.scene{height:128px}.tag{left:6px;top:6px;padding:4px 7px;font-size:12px}.meter{gap:5px}.startline{gap:12px}.startline span{font-size:13px}.go{width:29px;height:29px}.actions{gap:8px}.subtitle{font-size:13px;padding-left:10px;margin-left:3px}
+}
+@media(max-width:720px){
+ .wrap{width:92%}nav>.wrap{min-height:62px}.subtitle{display:none}.logo{font-size:19px;gap:5px}.logo svg{width:37px;height:36px}.stat{font-size:16px;gap:4px}.stat span{font-size:13px}.stat svg{width:22px;height:22px}.actions .stat{margin:0 4px 0 0}.actions{gap:7px}.iconbtn{width:35px;height:35px}.iconbtn svg{width:18px;height:18px}.chip{font-size:13px;height:35px;padding:0 10px;border-radius:12px;gap:4px}.chip .count{padding:1px 5px;font-size:12px}.chip svg{width:17px}
+ .hero{margin-top:16px;border-radius:23px;min-height:216px;box-shadow:0 4px 0 #d9dcf4}.heroText{padding:26px 0 30px 5%}.hero h1{font-size:5.3vw;letter-spacing:.3px;-webkit-text-stroke:.75px;text-shadow:0 3px #15144999}.hero>.pilot{width:55%;right:-5%}.strap{font-size:13px;gap:8px;margin:10px 0 21px}.strap i{width:3px;height:3px}.startline span{display:none}.launch{min-height:44px;min-width:148px;font-size:16px;padding:0 16px;gap:7px;border-radius:15px}.launch .icon{width:16px}
+ .section{margin:25px 0 13px}.section-title{font-size:19px;gap:6px}.section-title svg{width:23px;height:23px}.switch{padding:3px;border-radius:13px}.switch button{font-size:13px;padding:8px 10px;border-radius:10px;gap:4px}
+ .levels{grid-template-columns:repeat(2,1fr);gap:15px 13px}.scene{height:clamp(104px,28vw,145px);border-radius:15px}.scene .orb{height:94%;top:6%;width:94%;left:4%}.level{border-radius:20px;padding:5px}.levelDesc{padding:10px 8px 11px}.levelDesc h3{font-size:17px}.meter{font-size:13px;margin-top:10px}.meter .icon{width:17px;height:17px}.track{height:6px}.tag{font-size:11px;left:5px;top:5px}.foot{font-size:12px;gap:5px;padding:15px 0 20px}
+ .game{padding-top:12px}.barTitle{margin-bottom:9px}.barTitle h2{font-size:17px}.back{font-size:14px}.roundinfo{font-size:13px}.time{font-size:16px;padding:4px 8px}.chart{padding:15px 14px 17px;border-radius:18px;gap:10px}.leg .center{font-size:13px;gap:4px}.rung{gap:3px;margin-top:13px}.rung i{height:7px}.rocket svg{width:27px;height:25px}
+ .paper,.report .paper{padding:18px 17px 22px;border-radius:21px;margin-top:14px}.question{font-size:21px;min-height:112px;padding:20px 0;line-height:2.1}.eyebrow{font-size:14px}.qhead{gap:5px}.qhead .switch button{font-size:13px;padding:7px 10px}.choice{font-size:17px;min-height:57px;padding:10px 7px}.choice .key{display:none}.choices{gap:12px}.feedback{padding:13px 15px}.feedback p{font-size:15px}.feedback h3{font-size:17px}.submit{margin-top:21px;gap:8px}.submit .btn{min-width:146px;min-height:47px}.hint{font-size:13px}.answers{font-size:15px}.breakdown{gap:7px}.report .btn{min-height:45px}.reviewlist h1{font-size:19px}.reviewrow{font-size:15px}.report-title h1{font-size:24px}.bigscore{font-size:36px}
+}
+@media(max-width:520px){
+ .blueMoon{display:none}.hero{min-height:187px}.hero>.pilot{height:90%;top:10%;width:61%;right:-8%}.hero h1{font-size:clamp(21px,6.4vw,31px)}.strap{font-size:clamp(10.5px,2.95vw,14px);gap:5px;margin:9px 0 19px}.launch{min-width:128px;min-height:42px;font-size:15px}.heroText{padding:25px 0 28px 5%}.switch button{font-size:12px;padding:8px}.section-title{font-size:17px}.section-title svg{width:20px}.navhome .chip>svg{display:none}.navhome .chip{padding:0 8px}.subtitle{display:none}.helpTop{display:none}.levelDesc small{margin-top:3px}.go{height:25px;width:25px}.go svg{width:17px}.back .long{display:none}.time{gap:4px}
+}
+@media(max-width:380px){.logo{font-size:17px;gap:2px}.logo svg{width:32px}.actions{gap:4px}.stat{font-size:14px}.stat span{font-size:12px}.stat svg{width:19px}.hero{min-height:163px}.section-title svg,.switch button svg{display:none}.levelDesc{padding:8px 5px 10px}.levelDesc h3{font-size:16px}.levelDesc small{font-size:11px}.scene{height:91px}.tag{font-size:10px;padding:3px 6px}.paper,.report .paper{padding:15px 12px 20px}.qhead .switch button{padding:7px 8px;font-size:12px}.question{font-size:19px}.btn{padding:0 13px}.leg .center{font-size:12px;gap:2px}.chart{padding:14px 11px}.barTitle h2{font-size:15px}.submit .btn{min-width:122px;font-size:15px}.hint{font-size:12px}.foot{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.particle{display:none}}
+</style></head>
+<body>
+<div id="app"></div><dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<script>
+"use strict";
+const BOOK=[[{"q":"国际单位制中，长度的基本单位是#，符号是 m。","a":[["米","m","公尺","米(m)","米（m）"]],"d":[["厘米","千米","毫米"]],"tip":"跑道一圈长 400 m，这里的 m 代表米。厘米和毫米也都是长度单位。"},{"q":"读数时，视线要#刻度线。","a":[["正对","垂直","垂直于","正对着","垂直对准","正对并垂直于","正对且垂直于","正对(垂直)","正对（垂直）"]],"d":[["斜对","平行于","偏离"]],"tip":"眼睛要正对所读的刻度，让视线垂直于尺面。斜着看，读数容易偏大或偏小。"},{"q":"物理学中把物体#的变化叫做机械运动。","a":[["位置","空间位置","相对位置","位置随时间","所在位置","所处位置"]],"d":[["形状","体积","温度"]],"tip":"以路灯为参照物，自行车从它旁边驶过，位置随时间改变，就发生了机械运动。"},{"q":"比较运动快慢：相同时间比#，相同路程比#。","a":[["路程","通过的路程","所走的路程","经过的路程","运动的路程","路程的长短","路程长短","走过的路程","跑的路程"],["时间","所用时间","所用的时间","运动时间","用时","时间的长短","时间长短","花费的时间","耗时","所花时间"]],"d":[["时间","质量","方向"],["路程","质量","方向"]],"tip":"同跑 10 秒，跑得远的更快。同跑 100 米，用时短的更快。"},{"q":"速度的国际单位是#，读作米每秒。","a":[["m/s","米每秒","米/秒","m·s⁻¹","m·s^-1","m.s^-1","m/s(米每秒)","米每秒(m/s)","ms⁻¹","ms^-1"]],"d":[["km/h","m/s²","s/m"]],"tip":"路程用米、时间用秒，两者相除得到米每秒，写作 m/s。"},{"q":"测量平均速度的实验原理是#。","a":[["v=s/t","v=路程/时间","平均速度=总路程/总时间","平均速度=路程/时间","速度=路程/时间","v=总路程/总时间","v平均=s总/t总","v=s总/t总","v均=s/t","v平均=s/t","平均速度=s/t","总路程/总时间","路程/时间","路程除以时间","总路程除以总时间","s/t","v̄=s/t"]],"d":[["v=t/s","v=s×t","v=s+t"]],"tip":"用总路程 s 除以对应的总时间 t，得到平均速度 v。中途停留的时间也要算进去。"},{"q":"声音是由物体的#产生的，振动停止，发声也停止。","a":[["振动","机械振动"]],"d":[["发光","反射","升温"]],"tip":"拨动琴弦，琴弦振动发声。用手按住琴弦，振动停止，琴弦也就停止发声。"},{"q":"声音在介质中以#的形式传播。","a":[["声波","波","波动","机械波"]],"d":[["光波","电磁波","电流"]],"tip":"扬声器的纸盆来回振动，使附近的空气时密时疏，这种变化向外传开就形成了声波。"},{"q":"声音的三个特性是音调、响度和#。","a":[["音色","音品","音质"]],"d":[["声速","频率","波长"]],"tip":"钢琴和小提琴奏出同样高、同样响的音，你还能分辨它们，靠的就是音色。"},{"q":"响度指声音的#，与发声体的振幅有关。","a":[["大小","强弱","强弱程度","大小程度","大小(强弱)","大小（强弱）"]],"d":[["高低","快慢","频率"]],"tip":"在同一位置听鼓声，用力敲鼓时鼓面振幅更大，听到的声音也更响。"},{"q":"声音可以传递#和能量。","a":[["信息","讯息"]],"d":[["物质","温度","质量"]],"tip":"听到上课铃，你就知道该回教室了。铃声把上课的信息传给了你。"},{"q":"从物理角度看，噪声是发声体做#振动时发出的声音。","a":[["无规则","不规则","无规律","没有规则","没有规律","杂乱无章的","不规则的","无规则的","无规律的","没有规律的","没有规则的","杂乱无章","不规律","杂乱的"]],"d":[["有规则","周期性","简谐"]],"tip":"观察噪声的波形，会发现波形杂乱，反映出发声体的振动缺少规律。"},{"q":"温度是表示物体#程度的物理量。","a":[["冷热","冷暖","热冷","冷或热","的冷热"]],"d":[["软硬","振动","膨胀"]],"tip":"一杯水从 60 ℃ 降到 30 ℃，温度降低，说明水变凉了。"},{"q":"物质有固态、液态和#三种状态。","a":[["气态","气体状态","气体"]],"d":[["雾态","冰态","粉末态"]],"tip":"冰、水和水蒸气分别对应固态、液态和气态。气态的水蒸气肉眼看不见。"},{"q":"晶体熔化时的温度叫做#。","a":[["熔点","熔化温度","熔化点"]],"d":[["沸点","着火点","露点"]],"tip":"标准大气压下，冰在 0 ℃ 熔化，这个温度就是冰的熔点。"},{"q":"物质从液态变成气态叫#，从气态变成液态叫液化。","a":[["汽化"]],"d":[["凝固","升华","熔化"]],"tip":"湿衣服晾干时，液态水变成水蒸气。这个过程叫汽化，记得用三点水的“汽”。"},{"q":"沸腾的条件是达到沸点且继续#热。","a":[["吸","吸热","吸收","吸收热量","从外界吸"]],"d":[["放","散","隔"]],"tip":"水刚沸腾就停止加热，余热散去后沸腾也会停止。持续沸腾需要继续吸热。"},{"q":"物质从固态直接变成气态叫#。","a":[["升华"]],"d":[["凝华","汽化","熔化"]],"tip":"干冰直接变成二氧化碳气体，跳过了液态，这种变化叫升华。"}],[{"q":"1 m = # cm，1 cm = # mm。","a":[["100","100cm","100厘米","一百","一百厘米"],["10","10mm","10毫米","十","十毫米"]],"d":[["10","1000","0.01"],["100","0.1","1000"]],"tip":"把 1 米平分成 100 份，每份是 1 厘米。尺上 1 厘米里又有 10 个毫米格。"},{"q":"记录测量结果时，要写出数字和#。","a":[["单位","计量单位","测量单位","相应的单位","对应的单位","数字的单位","单位符号"]],"d":[["量程","零刻度线","真实值"]],"tip":"只写 15，看不出是 15 毫米还是 15 厘米。数字配上单位才表示确定的长度。"},{"q":"判断物体是否运动时，被选作标准的物体叫#。","a":[["参照物","参考物","参照物体","参考物体"]],"d":[["声源","运动轨迹","研究对象"]],"tip":"判断列车是否开动，可以看它与站台的相对位置是否变化。这里的站台就是参照物。"},{"q":"速度是表示物体运动#的物理量。","a":[["快慢","的快慢","快慢程度","的快慢程度","快与慢"]],"d":[["时间","方向","路程"]],"tip":"两人跑同样的路程，用时短的人速度更大。速度越大，运动越快。"},{"q":"1 m/s = # km/h。","a":[["3.6","3.6km/h","3.6千米每小时","3.6公里每小时","3.6千米/小时","3.6公里/小时","三点六"]],"d":[["36","0.36","60"]],"tip":"每秒走 1 米，1 小时有 3600 秒，就能走 3600 米，也就是 3.6 千米。"},{"q":"实验中用刻度尺测路程，用#测时间。","a":[["秒表","停表","电子秒表","机械秒表","计时器","秒表或停表","停表或秒表","秒表(停表)","停表(秒表)"]],"d":[["温度计","天平","量筒"]],"tip":"小车经过起点时按下秒表，到终点时停表，读出的就是这段路程所用的时间。"},{"q":"正在发声的物体叫做#。","a":[["声源","发声体","发声物体","声音的来源"]],"d":[["介质","受声体","共鸣箱"]],"tip":"人说话时声带振动，声带就是声源。敲鼓时，振动发声的鼓面就是声源。"},{"q":"15 ℃时空气中的声速约为# m/s。","a":[["340","340m/s","340米每秒","340米/秒","三百四十"]],"d":[["1500","34","3400"]],"tip":"在 15 ℃ 的空气中，声音每秒约传 340 米，3 秒就能传约 1020 米。"},{"q":"音调指声音的#，由发声体振动的频率决定。","a":[["高低","高低程度"]],"d":[["强弱","大小","快慢"]],"tip":"同一根琴弦绷得越紧，拨动后振动得越快，频率越高，音调也越高。"},{"q":"振幅越大，响度越#。","a":[["大","强","响"]],"d":[["小","弱","低"]],"tip":"在同一位置听同一根琴弦，拨得越用力，振幅越大，声音就越响。"},{"q":"蝙蝠靠#来导航和捕捉食物。","a":[["超声波","回声定位","超声","超声定位","超声波定位","超声波回声定位","超声波的回声定位","利用超声波回声定位","回声","超声波(回声定位)","超声波（回声定位）","回声定位法","超声波的反射","超声波的回声","发射和接收超声波","超声波回波"]],"d":[["次声波","紫外线","无线电波"]],"tip":"蝙蝠发出超声波，再根据回声判断猎物的方位和距离，这种方法叫回声定位。"},{"q":"人们以#（符号 dB）为单位表示声音强弱的等级。","a":[["分贝","dB","分贝(dB)","分贝（dB）"]],"d":[["赫兹","牛顿","米每秒"]],"tip":"噪声计显示 60 dB，读作 60 分贝。分贝用来表示声音强弱的等级。"},{"q":"标准大气压下，冰水混合物的温度是# ℃。","a":[["0","0℃","0°C","0摄氏度","零","零摄氏度"]],"d":[["100","-10","4"]],"tip":"标准大气压下，纯冰和水达到平衡时温度是 0 ℃。冰还没熔完时，吸热也不升温。"},{"q":"物质从固态变成液态叫#，从液态变成固态叫凝固。","a":[["熔化"]],"d":[["溶解","液化","升华"]],"tip":"冰变成水是熔化，水变成冰是凝固。写物态变化的名称时，“熔”用火字旁。"},{"q":"晶体凝固时的温度叫做#。","a":[["凝固点","凝固温度"]],"d":[["沸点","露点","着火点"]],"tip":"标准大气压下，纯水在 0 ℃ 凝固成冰，0 ℃ 就是水的凝固点。"},{"q":"汽化有蒸发和#两种方式。","a":[["沸腾"]],"d":[["液化","升华","凝华"]],"tip":"晾衣服时水在表面蒸发。烧开水时，水的内部和表面同时发生剧烈的汽化，叫沸腾。"},{"q":"气压越高，液体的沸点越#。","a":[["高"]],"d":[["低","不稳定","接近零度"]],"tip":"高压锅内气压较高，水的沸点随之升高，水温超过 100 ℃ 才沸腾。"},{"q":"升华过程要#热，凝华过程要放热。","a":[["吸","吸热","吸收","吸收热量","从外界吸"]],"d":[["放","散","隔"]],"tip":"干冰升华时从周围吸热，使周围温度降低，所以可以用来冷藏食品。"}],[{"q":"测量长度的基本工具是#。","a":[["刻度尺","有刻度的尺子","带刻度的尺子","米尺","直尺","刻度直尺","带刻度的直尺"]],"d":[["量筒","温度计","秒表"]],"tip":"用刻度尺量铅笔长度时，若左端对着 1 cm，右端对着 9 cm，笔长就是 8 cm。"},{"q":"测量值与真实值之间的差异叫#。","a":[["误差","测量误差"]],"d":[["错误","分度值","估读值"]],"tip":"测量工具的精度有限，操作正确也会有误差。把刻度读错一格则属于测量错误。"},{"q":"物体相对参照物位置改变了，则物体是#的。","a":[["运动","运动着","在运动","相对运动"]],"d":[["静止","匀速运动","匀速直线运动"]],"tip":"以站台为参照物，驶离车站的列车与站台的相对位置改变了，列车就在运动。"},{"q":"速度等于运动物体在#内通过的路程。","a":[["单位时间","单位的时间","每单位时间"]],"d":[["任意时间","全部时间","相同时间"]],"tip":"速度为 5 m/s，表示每秒通过 5 米。这里的 1 秒就是一个单位时间。"},{"q":"沿着直线且速度#的运动叫匀速直线运动。","a":[["不变","保持不变","恒定","恒定不变","大小不变","大小保持不变","一直不变","保持恒定","处处相等","相等"]],"d":[["不断增大","逐渐减小","时快时慢"]],"tip":"匀速直线运动的轨迹是直线，在任意相等的时间内，物体通过的路程都相等。"},{"q":"斜面坡度要较小，使小车运动时间较#，便于测量。","a":[["长","久","长一些"]],"d":[["短","不稳定","难确定"]],"tip":"斜面缓一些，小车下滑相同路程用时更长，按表时的反应时间对测量结果影响更小。"},{"q":"声音的传播需要#，真空不能传声。","a":[["介质","传播介质","传声介质","物质","传声的介质","传声物质","物质介质"]],"d":[["真空","光线","电流"]],"tip":"声音靠介质中的粒子传递振动。真空里没有这样的粒子，声音就无法传播。"},{"q":"声速大小与介质的种类和#有关。","a":[["温度","介质温度","介质的温度"]],"d":[["响度","音色","音调"]],"tip":"同样在空气中，温度升高时声速会增大。所以给出声速时常常注明气温。"},{"q":"频率是物体每秒振动的#，单位是 Hz。","a":[["次数","频次","总次数","次数多少","振动次数","振动的次数"]],"d":[["幅度","距离","时间"]],"tip":"琴弦每秒振动 440 次，它的频率就是 440 Hz，读作 440 赫兹。"},{"q":"“闻其声知其人”是根据声音的#来判断的。","a":[["音色","音品","音质"]],"d":[["音调","响度","声速"]],"tip":"不同人的发声器官有差别，即使说同一句话，声音也各有特色，这就是音色的差异。"},{"q":"声呐是利用#在水中传播来探测目标的装置。","a":[["超声波","超声","声波","超声波的回声","超声波的反射","声波的反射"]],"d":[["紫外线","无线电波","X射线"]],"tip":"声呐发出超声波并接收回声。声速乘以往返时间，再除以 2，就得到目标距离。"},{"q":"摩托车安装消声器是在#处减弱噪声。","a":[["声源","发声体","噪声源","声源点","声音产生","发声"]],"d":[["人耳","传播途径","接收端"]],"tip":"消声器装在摩托车排气口，直接减小排气时发出的噪声，属于在声源处减弱噪声。"},{"q":"热力学温度 T 与摄氏温度 t 的关系是 T = #。","a":[["t+273.15","273.15+t","T=t+273.15","T=273.15+t"]],"d":[["t−273.15","273.15−t","t+100"]],"tip":"把摄氏温度换算成开尔文时，数值加 273.15。例如 0 ℃ 对应 273.15 K。"},{"q":"熔化过程要#热，凝固过程要放热。","a":[["吸","吸热","吸收","吸收热量","从外界吸"]],"d":[["放","散","隔"]],"tip":"冰块放进饮料里，从饮料中吸热后熔化，饮料也随之变凉。"},{"q":"同一种晶体的熔点和凝固点是#的。","a":[["相同","相等","一样","一致","同样","一样高","等同","相同的","相等的","一样的","一致的"]],"d":[["不同","毫无关系","互为相反数"]],"tip":"同一气压下，两者相同。例如标准大气压下，冰的熔点和水的凝固点都是 0 ℃。"},{"q":"沸腾是在液体#和表面同时发生的剧烈汽化现象。","a":[["内部","里面","内部各处","里","内"]],"d":[["上方","外部","外侧"]],"tip":"水沸腾时，大量气泡在水中形成、上升并变大，说明液体内部也在发生汽化。"},{"q":"蒸发在#温度下都能发生，且只在液体表面进行。","a":[["任何","任意","各种","所有","一切","任一","任何的","任意的","各个","每个"]],"d":[["特定","某一固定","指定"]],"tip":"冬天晾的湿衣服也能慢慢变干。液态水在低温下也能蒸发，无须达到沸点。"},{"q":"樟脑丸变小、灯丝变细都是#现象。","a":[["升华"]],"d":[["汽化","凝华","液化"]],"tip":"樟脑丸和白炽灯的钨丝都能从固态直接变成气态，留下的固体就越来越少。"}],[{"q":"使用刻度尺前要观察零刻度线、量程和#。","a":[["分度值","最小分度值","最小刻度值","分度","最小刻度"]],"d":[["平均值","真实值","估计值"]],"tip":"刻度尺上相邻两条刻度线对应的长度就是分度值。若 1 厘米分成 10 小格，每格为 1 毫米。"},{"q":"减小误差常用#的方法。","a":[["多次测量取平均值","多次测量求平均值","多次测量取平均","多次测量求平均","多次测量算平均值","多次测量后取平均值","多次测量再取平均值","多次测量并取平均值","多次测量然后取平均值","多次测量后求平均值","多次测量并求平均值","重复测量取平均值","反复测量取平均值","多次测量取均值","多次测量取其平均值","多测几次取平均值","多次测量取平均数","多次测量求平均数","多次测量后取平均","多测取平均值","多次测量取算术平均值","多测几次求平均值","多次测量求算术平均值","多次测量取它们的平均值","多次测量取其平均数","多次测量计算平均值","多次测量后取平均数","多测几次取平均","多次测量再取平均","测量多次取平均值","测量多次求平均值","测多次取平均值","多次测量算平均","多次测量，取平均值","多次测量，求平均值"]],"d":[["多次测量取最大值","多次测量取最小值","只保留第一次读数"]],"tip":"在相同条件下多次测量同一长度，再取平均值，可以减小偶然误差。"},{"q":"运动和静止是#的，取决于所选的参照物。","a":[["相对","相对的","有相对性","具有相对性"]],"d":[["绝对","固定不变","互不相关"]],"tip":"坐在行驶的车里，你相对座椅静止，相对路边的树运动，判断结果取决于参照物。"},{"q":"速度的公式是#。","a":[["v=s/t","v=路程/时间","平均速度=总路程/总时间","平均速度=路程/时间","速度=路程/时间","v=总路程/总时间","平均速度=s/t","速度=s/t","总路程/总时间","路程/时间","路程除以时间","速度等于路程除以时间","s/t"]],"d":[["v=t/s","v=s×t","v=s+t"]],"tip":"速度等于路程除以时间。跑 100 米用了 20 秒，平均速度就是 5 m/s。"},{"q":"变速运动用#速度来粗略描述运动快慢。","a":[["平均","平均速度"]],"d":[["初始","末","最大"]],"tip":"骑车时有快有慢，用全程路程除以全程时间，算出的平均速度反映这一路的总体快慢。"},{"q":"小车沿斜面下滑时速度越来越#，做变速运动。","a":[["大","快"]],"d":[["小","慢","低"]],"tip":"小车从静止开始沿斜面加速下滑，相同时间内通过的路程越来越长，速度也越来越大。"},{"q":"声音可以在固体、液体和#中传播。","a":[["气体","气态物质","气体介质","空气"]],"d":[["真空","磁场","电场"]],"tip":"敲桌声能沿桌面传播，水下能听到声音，平时交谈的声音则靠空气这种气体传播。"},{"q":"回声是声音遇到障碍物被#回来的现象。","a":[["反射","反射了"]],"d":[["吸收","折射","衍射"]],"tip":"对着远处的山崖喊一声，声波碰到崖壁后反射回来，传到耳朵里就形成了回声。"},{"q":"频率越高，音调越#。","a":[["高","尖","尖锐"]],"d":[["低","小","沉"]],"tip":"同一把尺子伸出桌面的部分越短，拨动时振动越快，频率越高，听起来就越尖。"},{"q":"高于 20000 Hz 的声音叫做#。","a":[["超声波","超声"]],"d":[["次声波","可听声","电磁波"]],"tip":"人的听觉频率上限通常约为 20000 Hz。超过这个频率的声波叫超声波。"},{"q":"超声波碎石是利用声音能传递#。","a":[["能量","能","声能","机械能"]],"d":[["信息","物质","温度"]],"tip":"聚焦的超声波能使结石破碎，说明声波可以把能量传给结石。"},{"q":"道路两旁设置隔音墙是在#过程中减弱噪声。","a":[["传播","声音传播","声音的传播","传声","声音传递","噪声传播","声波传播","传递","噪声的传播","传播的"]],"d":[["发声","接收","振动产生"]],"tip":"隔音墙立在车辆和居民楼之间，阻挡一部分声波传向居民楼，作用在声音传播的途中。"},{"q":"常用温度计是根据液体#的规律制成的。","a":[["热胀冷缩","受热膨胀遇冷收缩","遇热膨胀遇冷收缩","受热膨胀受冷收缩","受热膨胀冷却收缩","受热膨胀降温收缩","热膨胀冷收缩","的热胀冷缩","受热膨胀遇冷缩小","受热膨胀、遇冷收缩","受热膨胀，遇冷收缩","受热膨胀、受冷收缩","遇热膨胀，遇冷收缩","遇热膨胀、遇冷收缩"]],"d":[["热缩冷胀","汽化吸热","凝固放热"]],"tip":"温度升高时，温度计里的测温液体膨胀，细管内的液面上升。降温时则相反。"},{"q":"晶体熔化时温度#，非晶体熔化时温度不断升高。","a":[["保持不变","不变","维持不变","恒定","保持恒定","恒定不变","一直不变","保持在熔点不变","保持在熔点"]],"d":[["持续升高","持续降低","先升后降"]],"tip":"气压不变时，晶体在熔化过程中持续吸热，温度却保持在熔点，直到全部熔化。"},{"q":"非晶体#（有/没有）固定的熔点。","a":[["没有","无","没","不存在","不具有"]],"d":[["有"]],"tip":"玻璃受热时会在一段温度范围内逐渐变软，像玻璃这样的非晶体没有固定的熔点。"},{"q":"液体沸腾时的温度叫做#。","a":[["沸点","沸腾温度"]],"d":[["熔点","凝固点","露点"]],"tip":"同一种液体的沸点随气压改变。标准大气压下，纯水的沸点是 100 ℃。"},{"q":"液化的两种方法是降低温度和#。","a":[["压缩体积","压缩气体体积","压缩气体","减小体积","减小气体体积","缩小体积","缩小气体体积","压缩气体的体积","减小气体的体积","压缩气态物质的体积","加压","增大压强","增加压强","增大气体压强","增大气体的压强","加大压强","加压缩小体积","加压压缩体积","压缩气体使体积减小"]],"d":[["增大体积","降低压强","增大表面积"]],"tip":"常温下给液化石油气加压，压缩它的体积，就能让它液化，便于装进钢瓶。"},{"q":"霜、雾凇、冰花的形成都是#现象。","a":[["凝华"]],"d":[["凝固","液化","升华"]],"tip":"霜和窗上的冰花由水蒸气直接变成冰晶，属于凝华。若是液态小水滴结冰，就属于凝固。"}]];
+
+const volumes=['四','五','六','七'],names=['启航星','光环星','冰晶星','烈焰星'], chapters=['机械运动','声现象','物态变化'];
+const icons={
+arrow:'<path d="M5 12h14m-6-6 6 6-6 6"/>',
+chev:'<path d="m9 5 7 7-7 7"/>',back:'<path d="M20 12H4m7 7-7-7 7-7"/>',
+star:'<path fill="#ffd750" stroke="#ec9b21" stroke-width="1.4" d="M10.7 2.8q1.3-2.2 2.6 0l2.5 5 5.5.9q2.2.4.7 2.1L18 15l.8 5.3q.4 2.6-2 1.3L12 19l-4.9 2.6q-2.2 1.2-1.9-1.3L6 15l-4-4.2q-1.6-1.8.7-2.1l5.5-.9Z"/><path stroke="#fff7b5" stroke-width="1.6" d="m9.7 9.6 2-4.1"/>',
+flame:'<path d="M13 1c2 7-4 7-1 12 1-2 4-2 5-6 8 10 1 16-5 16S0 17 6 8c.5 2 1 3 2 3-1-5 2-6 5-10" fill="#ff8143" stroke="#ed622c" stroke-width="1.2"/><path d="M12 13c-5 4-3 8 0 8s5-3 2-6l-2 2Z" fill="#ffe467" stroke="none"/>',
+book:'<path d="M5 19V5a2 2 0 0 1 2-2h12v18H7a2 2 0 0 1 0-4h12M10 3v8l2.5-1.8L15 11V3"/>',
+sound:'<path d="M3 9h4l5-5v16l-5-5H3ZM16 8q3 4 0 8m3-11q6 7 0 14"/>',
+mute:'<path d="M3 9h4l5-5v16l-5-5H3Zm13 1 5 5m0-5-5 5"/>',
+help:'<path d="M8 8a4 4 0 1 1 6 3.5c-2 1-2 2-2 3m0 4.5v.1" stroke-width="2.5"/>',
+play:'<path fill="currentColor" d="M5 4Q5 1.8 7 3l13 8q1.6 1 0 2L7 21q-2 1.2-2-1Z" stroke="none"/>',
+flag:'<path d="M5 22V4m0 0c5-6 8 5 16 0v11c-8 4-11-6-16-1Z" fill="#7466f0" stroke="#4e43c8"/><path stroke="#fff" stroke-width="1.5" d="M8 5.8v4.5"/>',
+timer:'<circle cx="12" cy="14" r="8"/><path d="M12 10v4l3 1M9 2h6m-3 0v3m6 3 2-2"/>',
+free:'<path d="M12 12c-2-3-3-5-6-5a5 5 0 0 0 0 10c5 0 7-10 12-10a5 5 0 1 1 0 10c-3 0-4-2-6-5Z"/>',
+ok:'<path d="m4 12 5 5L20 6" stroke-width="2.8"/>',x:'<path d="m6 6 12 12M18 6 6 18" stroke-width="2.5"/>',
+save:'<path d="M6 18a5 5 0 0 1-1-10 7 7 0 0 1 13.3 1A4.6 4.6 0 0 1 18 18"/><path d="m8 14 3 3 5-6"/>',
+motion:'<path d="m5 8 6-4 4 4 5-1M3 12h4m-6 4h4m11 5-3-7-5-1 6-6m-1 7-4 6H5"/><circle cx="17" cy="3" r="1.5" fill="currentColor"/>',
+wave:'<path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4" stroke-width="2.5"/>',
+drop:'<path d="M12 2Q5 10 5 14a7 7 0 1 0 14 0q0-4-7-12Zm-3 12q0 3 3 3"/>',
+redo:'<path d="M4 6v5h5m-5 0a8 8 0 1 1 2 7"/>',
+pen:'<path d="m4 15 12-12q1-1 2 0l3 3q1 1 0 2L9 20l-6 1Zm10-10 5 5"/>',
+};
+function ic(n){return `<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${icons[n]}</svg>`}
+const logo=`<svg viewBox="0 0 58 52" aria-hidden="true"><g transform="rotate(-28 29 26)" stroke="#242459" stroke-width="2.7"><circle cx="29" cy="26" r="19" fill="#ffcb45"/><path fill="#ff9d36" stroke="none" d="M13 33Q33 38 46 20A17.7 17.7 0 0 1 13 33"/><path d="M10 21C-21 27 37 48 56 27q2-4-8-6l.1 5Q32 33 10 26Z" fill="#9b87ff"/><path d="M19 17q4-5 11-5" stroke="#fff4a0" stroke-width="4" stroke-linecap="round"/></g><path fill="#7364ef" d="m49 0 2.7 6.3L58 9l-6.3 2.7L49 18l-2.7-6.3L40 9l6.3-2.7Z"/></svg>`;
+const ship=`<svg aria-hidden="true" viewBox="0 0 58 44" stroke="#1f2355" stroke-width="2.2" stroke-linejoin="round"><path fill="#ff9447" d="M20 15 1 22l19 7Z"/><path d="M17 19 7 22l10 3" fill="#ffe77e" stroke="none"/><path fill="#ff7158" d="M20 17l-9-9C24 2 29 6 37 14v16q-12 13-26 6l9-9"/><path d="M17 14Q40 4 56 22 40 40 17 30Z" fill="#fff"/><circle cx="34" cy="22" r="6" fill="#5be2ff"/><path d="M45 14q6 2 11 8-5 6-11 8Z" fill="#ff7859"/></svg>`;
+const paint=[['#d5f7f2','#07766b','#36c6a8','#95ffe2','#32d4bb','#1678a5','#118a97'],['#fff0d0','#995411','#f5ab3e','#fff79e','#ffb537','#ec682a','#eb772d'],['#e9e5ff','#5e47bd','#9680fd','#e9d5ff','#9a87fd','#5944cf','#6751db'],['#ffdfdc','#b83440','#ff7b66','#ffc576','#ff795d','#cf3455','#e6374c']];
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+function sky(w,h,n,dark=true,seed=72){
+ let rand=()=>((seed=seed*16807%2147483647)/2147483647);
+ return `<svg class="art" aria-hidden="true" viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice">${repeat(n,i=>{
+ const x=rand()*w,y=rand()*h,r=rand()*1.4+.35;
+ const col=dark?(i%5?'#fff':'#ffe888'):(i%3?'#fff':'#7778b0');
+ return i%11?`<circle cx="${x|0}" cy="${y|0}" r="${r.toFixed(1)}" opacity="${(rand()*.65+.19).toFixed(2)}" fill="${col}"/>`:`<path class="sparkle" style="animation-delay:-${i%5}s" transform="translate(${x|0} ${y|0}) scale(${(r*.66).toFixed(1)})" d="M0-7Q.6-.6 6 0 .6.6 0 7-.6.6-6 0-.6-.6 0-7" fill="${col}"/>`})}</svg>`
+}
+function planet(n){
+ let [bg,ink,c,a,b,d,f]=paint[n],id='planet'+n;
+ const detail=[
+ '<path d="M55 9Q110 43 189 8L187 38Q123 76 43 34ZM59 89Q111 128 193 91L184 105Q125 140 59 109" fill="#128eac" opacity=".46"/><path d="M35 44Q121 97 199 43L198 65Q115 116 44 57" fill="#b3fff2" opacity=".72"/><path d="M60 69Q98 91 129 88m12 0q22-2 28-8M91 36q9 4 25 5" fill="none" stroke="#e8fff6" stroke-width="4.5" stroke-linecap="round" opacity=".82"/>',
+ '<path d="M61 21Q107 56 187 21V34Q110 69 50 27ZM52 66Q115 104 190 65L190 80Q130 123 44 83ZM61 109Q120 135 169 112L158 135H65Z" fill="#f4792f" opacity=".65"/><path d="M48 45Q109 80 192 45V55Q107 92 55 58" fill="#fff2a7" opacity=".85"/><path d="M74 91q34 15 96 5" fill="none" stroke="#ffec8a" stroke-width="5"/>',
+ [[92,45,13],[150,86,18],[92,104,8],[113,69,5],[145,29,6],[126,122,7],[70,72,4],[167,58,6]].map(([x,y,r])=>`<circle cx="${x}" cy="${y+2}" r="${r}" fill="#ebd5ff" opacity=".8"/><circle cx="${x}" cy="${y}" r="${r}" fill="#6353cb" opacity=".66"/><ellipse cx="${x+1}" cy="${y+3}" rx="${r*.8}" ry="${r*.69}" fill="#9c88ee" opacity=".85"/>`).join(''),
+ '<path fill="#ffce79" d="m58 26 76 1q17 0 10 8l-12 6c-12 12 55 0 60 7l10 13-60-4q-25 2-16 10l9 4H93q-15-3-5-11l10-4q10-8-16-8l-27 1Z" opacity=".8"/><path fill="#cd2d50" opacity=".55" d="M54 75q108-9 80 6-25 9 9 13l57-3-15 20-89 2q-18-4-9-11 22-14-22-9Z"/><path d="M138 72h30m-67 30h17" stroke="#ffb568" stroke-width="7" stroke-linecap="round"/>'
+ ][n], tilt=[-21,-21,18,24][n];
+ return `<svg viewBox="0 0 240 150" aria-hidden="true" class="orb"><defs>
+ <radialGradient id="${id}" cx="30%" cy="19%" r="80%"><stop stop-color="${a}"/><stop offset=".55" stop-color="${b}"/><stop offset="1" stop-color="${d}"/></radialGradient>
+ <clipPath id="${id}clip"><circle cx="120" cy="74" r="55"/></clipPath></defs>
+ <ellipse cx="121" cy="138" rx="41" ry="5" fill="${f}" opacity=".15"/>
+ <g transform="rotate(${tilt} 120 74)">
+ <ellipse cx="120" cy="74" rx="94" ry="21" fill="none" stroke="${n===1?'#ed853b':'#fff'}" stroke-width="${n===1?12:2}" opacity=".8"/>
+ <circle cx="120" cy="74" r="55" fill="url(#${id})"/>
+ <g clip-path="url(#${id}clip)">${detail}<path d="M53 87Q140 159 175 45L192 143H49" fill="${d}" opacity=".38"/></g>
+ <path d="M80 49q11-17 32-21" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5" opacity=".56"/>
+ <path d="M26 74a94 21 0 0 0 188 0" stroke="${n===1?'#fff2a3':'#fff'}" fill="none" stroke-width="${n===1?11:2}" stroke-linecap="round" opacity="${n===1?1:.74}"/>
+ <circle cx="${n%2?32:203}" cy="${n%2?82:84}" r="${[8,6,10,7][n]}" fill="url(#${id})"/>
+ </g><g fill="${c}"><path d="M45 81q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11M190 17q.5 7 7 8-6 .5-7 8-1-7-7-8 6-1 7-8"/><circle cx="206" cy="89" r="3"/><circle cx="63" cy="117" r="3"/></g></svg>`
+}
+
+function astronaut(){return `<svg class="pilot" viewBox="0 0 560 296" aria-hidden="true">
+<defs>
+ <linearGradient id="ice" x2=".45" y2="1"><stop stop-color="#fff"/><stop offset=".67" stop-color="#f1f5ff"/><stop offset=".7" stop-color="#c3cffd"/><stop offset="1" stop-color="#95a2ee"/></linearGradient>
+ <linearGradient id="visor" x2=".6" y2="1"><stop stop-color="#5355b6"/><stop offset=".5" stop-color="#24265d"/><stop offset=".93" stop-color="#0a174e"/></linearGradient>
+ <linearGradient id="warm" x2=".45" y2="1"><stop stop-color="#ffe970"/><stop offset=".49" stop-color="#ffb441"/><stop offset="1" stop-color="#f05b46"/></linearGradient>
+ <linearGradient id="ground" x2=".1" y2="1"><stop stop-color="#98a2ff"/><stop offset="1" stop-color="#5444c8"/></linearGradient>
+ <linearGradient id="tail"><stop stop-color="#9fdffb" stop-opacity="0"/><stop offset="1" stop-color="#b8ebff"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#8daeff" stop-opacity=".88"/><stop offset="1" stop-color="#847bfe" stop-opacity="0"/></radialGradient>
+ <path id="glint" d="M0-12Q1-1 10 0 1 1 0 12-1 1-10 0-1-1 0-12" fill="#fff1a5"/>
+</defs>
+<circle cx="289" cy="151" r="202" fill="url(#aura)"/>
+<g opacity=".72" transform="rotate(-32 310 160)" fill="url(#tail)">
+<path d="M-80 15h245v-5ZM-97 121H61v-4ZM357 220h152v-3ZM449 13h145V9Z"/></g>
+<path d="M-92 285q37-84 186-89C335 189 321 39 574 59" fill="none" stroke="#bbbaff" stroke-width="2" stroke-dasharray="6 9" stroke-linecap="round" opacity=".8"/>
+<g transform="translate(463 73) rotate(-27)">
+ <ellipse rx="75" ry="15" fill="none" stroke="#f38c50" stroke-width="9"/>
+ <circle r="43" fill="url(#warm)"/>
+ <path d="M-34-24q31 11 68-2m-74 15Q-6 1 40-12" stroke="#ff8d44" fill="none" stroke-width="6"/>
+ <path d="M-37 21q35 9 75-1" fill="none" stroke="#ffb159" stroke-width="6"/>
+ <path d="M-75 0a75 15 0 0 0 150 0" stroke="#ffe99d" fill="none" stroke-linecap="round" stroke-width="9"/>
+ <path d="M-18-33q13-6 25-3" stroke="#fff6bc" stroke-width="4" fill="none" stroke-linecap="round"/>
+</g>
+<g class="blueMoon" transform="translate(91 96) rotate(-19)">
+ <circle r="23" fill="#6ce6f7"/><path d="M-22-7Q-4-2 21-9m-43 16Q2 12 22 5" fill="none" stroke="#46b9ec" stroke-width="6"/>
+ <path d="M-21 8Q7 39 21-10q9 31-20 33-17 1-22-15" fill="#2f8edc"/><path d="M-15-13q4-5 13-6" fill="none" stroke="#f1ffff" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="M-175 515Q40 241 194 277T390 259Q487 190 636 225V515Z" fill="#9d97ff" opacity=".42"/>
+<path d="M87 526Q385 170 672 251V530Z" fill="url(#ground)" stroke="#b1c3ff" stroke-width="4"/>
+<g fill="#5544c4" stroke="#a29eff" stroke-width="4" transform="rotate(-12 444 260)"><ellipse cx="447" cy="257" rx="30" ry="9"/><ellipse cx="543" cy="281" rx="47" ry="14"/><ellipse cx="379" cy="279" rx="13" ry="5"/></g>
+<g transform="rotate(11 451 242)" stroke-linecap="round">
+ <path d="M450 246V156" stroke="#f7f3ff" stroke-width="5"/><path d="M452 159c27-13 42 11 70 0l-9 18 8 20c-25 9-44-12-69-1" fill="#ff895f"/><path d="M452 160c27-13 42 10 70 0" fill="none" stroke="#ffba89" stroke-width="3"/><path transform="translate(482 179)" fill="#fff9cf" d="M0-12 4-4 12-3 6 3 7 11 0 7-7 11-6 3-12-3-4-4Z"/><circle cx="450" cy="151" r="5" fill="#ffd55a"/>
+</g>
+<g class="sparkle"><use href="#glint" x="145" y="54"/><use href="#glint" x="32" y="157"/><use href="#glint" x="385" y="45"/><use href="#glint" x="404" y="208"/><use href="#glint" x="522" y="125"/></g>
+<g class="float">
+<path d="M239 166C132 98 89 160 126 203S26 232-128 420" stroke="#9e9efb" stroke-width="7" fill="none"/><path d="M238 163C133 96 89 159 126 201S26 229-128 417" stroke="#e4e8ff" stroke-width="3" fill="none"/>
+<g transform="rotate(16 276 144)" stroke="#28276a" stroke-linejoin="round" stroke-width="3.5" stroke-linecap="round">
+ <rect x="210" y="129" width="101" height="87" rx="20" fill="#8499e9"/><rect x="210" y="147" width="26" height="41" rx="6" fill="#ff9d50"/>
+ <path d="M247 200q-9 24-36 25-15 8-5 28c31 11 64-9 73-33l21 9 5 25q15 9 36-3l-1-28q-6-28-35-34" fill="url(#ice)"/>
+ <path d="M222 225q7 10 6 27l-11 3q0-22-6-29Zm82 15q18 1 35-4v12q-16 5-34 3Z" fill="#ff9855"/>
+ <path d="M213 224q-11-15-24-13l-6 39q9 7 30 3Z" fill="url(#ice)"/><rect x="178" y="208" width="12" height="45" rx="5" fill="#6b76ca" transform="rotate(7 184 230)"/>
+ <path d="M305 251q18 0 34-5 22-2 22 13l-54 7Z" fill="#fff"/><rect x="305" y="258" width="60" height="11" rx="5" fill="#8391e0" transform="rotate(-6 335 263)"/>
+ <path d="M237 142q-25 41-61 33l-6 26q46 12 82-27m62-35q25 15 49-33l24 14q-17 60-69 56" fill="url(#ice)"/>
+ <path d="m194 175-3 28-15-1 5-28zm164-60 25 14-8 12-25-15Z" fill="#ffa351"/>
+ <path d="M179 178c-7-5-9-17-15-13-4 2-1 9-2 10-9-5-24 7-16 20 6 10 20 8 29 4Z" fill="url(#ice)"/>
+ <path d="M363 116q-10-17-2-23 5-4 8 8 3-26 15-22 7 1 3 16 12-14 17-5 5 10-17 37Z" fill="url(#ice)"/>
+ <path d="M237 147q-7 22-4 63 45 21 89-2l-4-61" fill="url(#ice)"/>
+ <path d="M235 195q43 20 86 1l2 13q-45 24-91 2Z" fill="#7283da"/>
+ <path d="M242 150q32 22 70 5" fill="none" stroke="#ec7152" stroke-width="12"/>
+ <rect x="258" y="168" rx="7" width="46" height="33" fill="#fbfbff" stroke-width="2.8"/><path d="M267 177h26" stroke="#5868ae" stroke-width="5"/>
+ <g stroke="none"><circle cx="269" cy="189" r="4" fill="#ff7448"/><circle cx="281" cy="189" r="4" fill="#ffcf45"/><circle cx="293" cy="189" r="4" fill="#3ac4bc"/></g>
+ <path d="M218 100 193 60" fill="none" stroke="#353777" stroke-width="5"/><circle cx="191" cy="56" r="9" fill="#ff8e44"/>
+ <rect x="332" y="76" rx="10" width="22" height="45" fill="#ff974c"/>
+ <path d="M210 98c0-45 28-76 72-76 43 0 72 30 68 77-3 40-33 62-72 62-41 0-68-24-68-63Z" fill="url(#ice)"/>
+ <path d="M230 98c0-26 22-43 57-43 33 0 55 16 55 42s-23 46-56 46c-36 0-56-19-56-45Z" fill="url(#visor)" stroke="#717ed4" stroke-width="6"/>
+ <path d="M244 90q6-20 31-24" fill="none" stroke="#a6cfff" stroke-width="7"/><path d="M325 117q-7 14-26 16" fill="none" stroke="#4e73cb" stroke-width="4"/>
+ <g fill="#94f9ff" stroke="none"><rect x="266" y="91" width="9" height="18" rx="5"/><rect x="309" y="88" width="9" height="18" rx="5"/></g>
+ <path d="M286 110q7 7 14-1" stroke="#9bf9ff" stroke-width="3" fill="none"/>
+ <path d="M233 59q14-22 40-25" stroke="#fff" stroke-width="7" fill="none"/>
+ <rect x="201" y="77" width="27" height="47" rx="12" fill="#ffa14c"/><path d="M209 90v20" stroke="#ffe796" stroke-width="5"/>
+</g>
+</g></svg>`}
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const app=$('#app'),dlg=$('#modal'),storageKey='physics-planets-72-v1';
+const num=n=>String(n).padStart(2,'0'),levelName=n=>'小测（'+volumes[n]+'）',item=id=>BOOK[Math.floor(id/18)][id%18];
+const escapeText=s=>String(s).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
+let memory=true, audio=null;
+function initial(){return {version:1,focus:'home',runs:{},best:[0,0,0,0],wrong:[],sound:true,mode:'choose',timed:false}}
+function restore(){
+ try{const raw=localStorage.getItem(storageKey);if(!raw)return initial();
+ const o=JSON.parse(raw);if(o.version!==1||!o.runs||o.best?.length!==4||!Array.isArray(o.wrong))return initial();
+ return o}catch{memory=false;return initial()}
+}
+let state=restore();
+function save(){
+ if(!memory)return;
+ try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{memory=false;warn()}
+}
+function warn(){if(!memory&&!$('.warn'))app.insertAdjacentHTML('afterbegin','<div role="status" class="warn">浏览器未开启本地存储，本次可以玩，关闭后进度可能丢失。</div>')}
+function sound(ok){
+ if(!state.sound)return;
+ try{
+ audio=audio||new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();
+ const t=audio.currentTime,osc=audio.createOscillator(),gain=audio.createGain();
+ osc.type='sine';osc.frequency.setValueAtTime(ok?520:260,t);osc.frequency.exponentialRampToValueAtTime(ok?1080:145,t+.14);
+ gain.gain.setValueAtTime(.0001,t);gain.gain.linearRampToValueAtTime(.08,t+.015);gain.gain.exponentialRampToValueAtTime(.0001,t+.23);
+ osc.connect(gain).connect(audio.destination);osc.start(t);osc.stop(t+.25)
+ }catch{}
+}
+function burst(n=20){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const box=$('.feedback,.bigscore')?.getBoundingClientRect();if(!box)return;
+ for(let i=0;i<n;i++){
+  const e=document.createElement('span'),a=Math.random()*6.28,d=60+Math.random()*167;
+  e.className='particle';e.setAttribute('aria-hidden','true');
+  e.style.cssText=`top:${box.y+12}px;left:${box.x+box.width*.5}px;--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d-60}px;--angle:${Math.random()*400}deg;font-size:${6+Math.random()*14}px`;
+  e.innerHTML=ic('star');document.body.append(e);setTimeout(()=>e.remove(),1100)
+ }
+}
+function normalize(s){return String(s).normalize('NFKC').trim().replace(/\s/g,'').replace(/[÷／∕]/g,'/').replace(/[−﹣]/g,'-').replace(/[。，,、！!]+$/g,'').replace(/除以/g,'/').replace(/等于/g,'=').replace(/(\d+)\.(\d*?)0+(?=$|[a-zA-Z°\u4e00-\u9fff])/g,(_,a,b)=>b?a+'.'+b:a)}
+function correct(q,k,text){
+ let s=normalize(text);if(!s)return false;
+ const alternatives=q.a[k].map(normalize);
+ if(alternatives.includes(s))return true;
+ if(/^[0-9]/.test(alternatives[0])){
+ const split=v=>v.match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+))([^0-9]*)$/);
+ const m=split(s);if(m)return alternatives.some(v=>{let z=split(v);return z&&Number(z[1])===Number(m[1])&&m[2]===z[2]})
+ }
+ return false
+}
+function shuffled(arr){let tmp=arr.slice();for(let i=tmp.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[tmp[i],tmp[j]]=[tmp[j],tmp[i]]}return tmp}
+function newRun(n,ids,timed){
+ return {n,ids,pos:0,records:[],draft:[],slot:0,options:[],finished:false,
+  end:timed?Date.now()+300000:0,expired:false}
+}
+function current(){return state.runs[state.focus]}
+function value(r){return r.records.filter(x=>x.ok).length}
+function streak(r){let c=0;for(const x of r.records)c=x.ok?c+1:0;return c}
+function bookmark(r,id,ok){
+ const set=new Set(state.wrong);if(ok)set.delete(id);else set.add(id);
+ state.wrong=Array.from(set).sort((a,b)=>a-b);
+}
+function expire(){
+ let dirty=false;
+ for(const r of Object.values(state.runs)){
+ if(!r.finished&&r.end&&r.end<=Date.now()&&r.records.length<r.ids.length){
+  r.finished=true;r.expired=true;dirty=true;
+  r.ids.slice(r.records.length).forEach(id=>bookmark(r,id,false))
+ }}
+ if(dirty)save();return dirty;
+}
+function launch(n,timed=state.timed){
+ state.runs[n]=newRun(n,Array.from({length:18},(_,i)=>n*18+i),timed);go(n)
+}
+function chooseLevel(n){
+ expire();const r=state.runs[n];
+ if(!r){launch(n);return}if(r.finished){go(n);return}
+ if(!!r.end!==state.timed){
+ popup('这关还有进度',`<p>${levelName(n)}的${r.end?'限时挑战':'自由练习'}已答 ${r.records.length} 题。重新开始会替换本关的作答记录，保留最高星数和错题。</p>
+ <button class="btn purple" data-act="resume" data-n="${n}">继续${r.end?'限时挑战':'自由练习'}</button><button class="btn softbtn" data-act="new" data-n="${n}">重新开始${state.timed?'限时挑战':'自由练习'}</button>`);return
+ }
+ go(n)
+}
+function startReview(list){
+ if(!list.length){go('book');return}
+ state.runs.review=newRun(-1,list.slice(),false);go('review')
+}
+function go(where){state.focus=where;if(typeof where==='number')state.last=where;render();window.scrollTo(0,0)}
+function submit(pass=false){
+ const r=current();if(!r||r.finished||r.records[r.pos])return;
+ if(expire()&&r.finished){render();return}
+ const id=r.ids[r.pos],q=item(id);
+ const raw=q.a.map((_,k)=>(r.draft[k]||'').trim());
+ if(pass&&raw.every(Boolean))return;if(!pass&&raw.some(x=>!x))return;
+ const marks=raw.map((s,k)=>correct(q,k,s)),ok=!pass&&marks.every(Boolean);
+ r.records.push({raw,marks,ok,pass});bookmark(r,id,ok);
+ if(r.n>=0)state.best[r.n]=Math.max(state.best[r.n],value(r));
+ sound(ok);render();if(ok)burst();
+ const submit=$('.submit');if(submit&&submit.getBoundingClientRect().bottom>innerHeight-10)submit.scrollIntoView({block:'end',behavior:'smooth'})
+}
+function next(){
+ const r=current();if(!r||r.finished||!r.records[r.pos])return;
+ if(r.pos===r.ids.length-1){r.finished=true;render();if(value(r))burst(32)}
+ else{r.pos++;r.slot=0;r.draft=[];r.options=[];render();if(state.mode==='type'&&!matchMedia('(pointer:coarse)').matches)$('input.blank')?.focus({preventScroll:true})}
+ window.scrollTo(0,0)
+}
+function switcher(act,values,active){
+ return `<div class="switch">${values.map(([v,label,i])=>`<button data-act="${act}" data-v="${v}" aria-pressed="${v===active}">${i?ic(i):''}${label}</button>`).join('')}</div>`
+}
+function head(){
+ const r=current(),home=state.focus==='home',total=state.best.reduce((a,b)=>a+b,0);
+ const control=`<button class="iconbtn" data-act="sound" title="${state.sound?'关闭':'开启'}音效" aria-label="${state.sound?'关闭':'开启'}音效">${ic(state.sound?'sound':'mute')}</button>`;
+ return `<nav class="${home?'navhome':''}"><div class="wrap row between">
+ <div class="row">${home?`<div class="logo">${logo}<span>物理<em>星球</em></span></div><span class="subtitle">八年级上册 · 第 1–3 章</span>`:`<button class="back" data-act="home">${ic('back')}返回<span class="long">星球地图</span></button>`}</div>
+ <div class="actions">${r?`<div class="stat" title="本局星数">${ic('star')}${value(r)}<span>/ ${r.ids.length}</span></div><div class="stat" aria-label="连续答对 ${streak(r)} 题">${ic('flame')}${streak(r)}<span>连击</span></div>`:`<div class="stat" title="四关最高星数之和">${ic('star')}${total}<span>/ 72</span></div>`}
+ ${home?`<button class="chip" data-act="book">${ic('book')}错题本<span class="count">${state.wrong.length}</span></button>`:''}
+ ${control}<button class="iconbtn helpTop" title="玩法说明" aria-label="玩法说明" data-act="help">${ic('help')}</button></div></div></nav>`
+}
+function footer(){return `<div class="center foot">${memory?ic('save')+'进度自动保存在本机':'本轮仅临时保存'}<span>·</span><button data-act="help">玩法说明</button></div>`}
+function homeScreen(){
+ const nextN=[state.last,0,1,2,3].find(i=>state.runs[i]&&!state.runs[i].finished&&!!state.runs[i].end===state.timed)??[0,1,2,3].find(i=>!state.runs[i]?.finished)??0;
+ const allDone=[0,1,2,3].every(i=>state.runs[i]?.finished),resume=!!state.runs[nextN]&&!state.runs[nextN].finished&&!!state.runs[nextN].end===state.timed;
+ return `<main class="wrap">
+ <section class="hero">${sky(1100,300,160)}${astronaut()}
+ <div class="heroText"><h1>物理星球<span>大冒险</span></h1>
+ <div class="strap">机械运动<i></i>声现象<i></i>物态变化</div>
+ <div class="row startline"><button class="btn primary launch" data-act="${allDone?'new':'level'}" data-n="${nextN}">${ic('play')}${resume?'继续闯关':allDone?(state.timed?'限时重玩':'重玩第一关'):state.timed?'限时挑战':'开始闯关'}</button>
+ <span>${resume?'第 '+(nextN+1)+' 关 · 第 '+(state.runs[nextN].pos+1)+' 题':state.timed?'每关 5 分钟':'4 关 · 共 72 题'}</span></div></div></section>
+ <div class="row between section"><h2 class="section-title">${ic('flag')}选择星球</h2>
+ ${switcher('timing',[['free','自由练习','free'],['timed','限时 5 分钟','timer']],state.timed?'timed':'free')}</div>
+ <section class="levels">${repeat(4,n=>{
+ const [bg,tone,fill]=paint[n],r=state.runs[n],best=state.best[n];
+ const sub=r&&!r.finished?(r.end?(r.records.length===18?'已答完':'计时中'):'第 '+(r.pos+1)+' 题'):r?.finished?'查看成绩':'18 题';
+ return `<button class="level" data-act="level" data-n="${n}" style="--bg:${bg};--tone:${tone};--fill:${fill}">
+ <div class="scene">${sky(240,150,28,false,n+17)}${planet(n)}<div class="tag">第 ${n+1} 关</div></div>
+ <div class="levelDesc"><div class="row between"><div><h3>${names[n]}</h3><small>${levelName(n)}· ${sub}</small></div><span class="go">${ic(best===18?'ok':'arrow')}</span></div>
+ <div class="meter"><span class="track"><i style="width:${best/18*100}%"></i></span><b class="row best">${ic('star')}${best} / 18</b></div></div></button>`
+ })}</section>${footer()}</main>`
+}
+function popup(title,html){dlg.innerHTML=`<div class="row between"><h2 id="dialogTitle">${title}</h2><button data-act="close" aria-label="关闭" class="iconbtn">${ic('x')}</button></div>${html}`;dlg.showModal()}
+function help(){
+ popup('怎样闯关',`<p><b>从任意一关出发。</b> 每关都有 18 题，每章 6 题。答对一道得 1 颗星，双空题要全对。地图累计每关的最高星数。</p>
+ <p><b>点选或手输。</b> 点空格能改答案。键盘可用 A–D 选词，回车提交和前进。手输支持常见同义词，公式注意大小写。</p>
+ <p><b>选限时再出发。</b> 每关 5 分钟，中途返回或关闭页面仍会计时。到时未提交的题也会进入错题本。</p>
+ <p><b>错题可以重练。</b> 答对就移出错题本。复习不改变原卷星数。进度仅保存在此浏览器，清理数据后可能丢失。</p>
+ <button class="btn primary" data-act="close">知道了</button>`)
+}
+
+function clockText(r){const t=Math.max(0,Math.ceil((r.end-Date.now())/1000));return num(Math.floor(t/60))+':'+num(t%60)}
+function chart(r){
+ return `<div class="chart">${sky(840,90,55,true,112)}${repeat(3,c=>`<div class="leg ${Math.floor(r.pos/6)===c?'on':''}">
+ <div class="center">${ic(['motion','wave','drop'][c])}${chapters[c]}</div>
+ <div class="rung">${repeat(6,k=>{let i=k+c*6;return `<i class="${r.records[i]?(r.records[i].ok?'ok':'err'):r.pos===i?'here':''}">${r.pos===i?'<span class="rocket">'+ship+'</span>':''}</i>`})}</div></div>`)}</div>`
+}
+function promptSection(r,id,q,rec){
+ const typed=state.mode==='type',k=r.slot;
+ let sentence=q.q.split('#').map((part,j)=>{
+ if(!j)return part;const i=j-1;
+ const v=escapeText(rec?(rec.marks[i]?q.a[i][0]:rec.raw[i]):r.draft[i]||''),label='第 '+(i+1)+' 空';
+ if(rec)return `<span class="blank ${rec.marks[i]?'good':'bad'}">${v||'未填'}${ic(rec.marks[i]?'ok':'x')}</span>`+part;
+ if(typed)return `<input autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="off" enterkeyhint="${j===q.a.length?'done':'next'}" class="blank" data-i="${i}" aria-label="${label}" maxlength="52" value="${v}" placeholder="${q.a.length>1?label:'填入答案'}" style="width:${Math.max(5.8,q.a[i][0].length+2)}em">`+part;
+ return `<button class="blank ${i===k?'active':''} ${v?'filled':''}" aria-label="${label} ${v||'待选'}" aria-pressed="${i===k}" data-act="slot" data-n="${i}">${v||(q.a.length>1?label:'?')}</button>`+part
+ }).join('');
+ let controls='';
+ if(!rec&&!typed){
+ if(!r.options.length)r.options=q.a.map((a,i)=>shuffled([a[0],...q.d[i]]));
+ controls=`<div class="choices">${r.options[k].map((v,i)=>`<button class="choice ${v===r.draft[k]?'selected':''}" data-act="pick" aria-pressed="${v===r.draft[k]}" data-n="${i}"><span class="key">${'ABCD'[i]}</span>${v}</button>`).join('')}</div>`
+ }else if(!rec){
+ const keys=[4,5,57].includes(id)?['m','s','t','v','=','/']:id===48?['T','=','t','+','−','.']:[18,22,25,30].includes(id)?['0','1','2','3','4','5','6','7','8','9','.']:[];
+ controls=`<div class="hint">${keys.length?'可点下方符号输入，也可以直接打字。':'直接在空格里填写答案，再提交。'}</div>${keys.length?`<div class="keys">${keys.map(s=>`<button data-act="key" data-v="${s}">${s}</button>`).join('')}<button data-act="key" data-v="DEL" aria-label="删除上一字符">⌫</button></div>`:''}`
+ }
+ return `<div class="question">${sentence}</div>${controls}`
+}
+function feedback(r,q,rec){
+ const progress=r.pos+1,ok=rec.ok,donePart=r.n>=0&&progress%6===0;
+ let title=ok?(streak(r)>=3?streak(r)+' 连击！':'答对了！')+' +1 星':rec.pass?'本题已加入错题本':'答错了，已加入错题本';
+ return `<div class="feedback pop ${ok?'':'miss'}" role="status">
+ <h3 class="row">${ic(ok?'star':'book')}${title}</h3>
+ <div class="answers">${q.a.map((a,k)=>`<span class="right">${ic('ok')}${q.a.length===1?'参考答案':'第 '+(k+1)+' 空'}　${a[0]}${a[0]==='正对'?'（垂直）':a[0]==='大小'?'（强弱）':a[0]==='超声波'&&r.ids[r.pos]===28?'（回声定位）':''}</span>`).join('')}</div><p>${q.tip}</p></div>
+ <div class="row between submit"><span class="hint">${donePart?chapters[r.pos/6|0]+' · '+r.records.slice(-6).filter(a=>a.ok).length+' / 6 星':(ok?'已获得 '+value(r)+' 颗星':'可在错题本重练')}</span>
+ <button class="btn primary" data-act="next">${progress===r.ids.length?'查看成绩':donePart?'前往'+chapters[progress/6]:'下一题'}${ic('arrow')}</button></div>`
+}
+function ready(r,q){return q.a.every((_,i)=>(r.draft[i]||'').trim().length>0)}
+function playing(r){
+ const id=r.ids[r.pos],q=item(id),rec=r.records[r.pos],review=r.n<0,number=r.pos+1;
+ const title=review?'错题重练':'第 '+(r.n+1)+' 关 · '+names[r.n],source=levelName(id/18|0);
+ const timed=r.end&&r.records.length<r.ids.length;
+ return `<main class="game wrap">
+ <div class="row between barTitle"><h2>${title}</h2>${timed?`<b class="row time">${ic('timer')}<span id="timer">${clockText(r)}</span></b>`:`<span class="roundinfo">${review?source+' 第 '+(id%18+1)+' 题':source+' · '+(r.end?'限时挑战':'自由练习')}</span>`}</div>
+ ${review?`<div class="meter" style="--fill:#675ae1"><div class="track"><i style="width:${r.records.length/r.ids.length*100}%"></i></div></div>`:chart(r)}
+ <section class="paper">
+ <div class="row between qhead"><div class="eyebrow">第 ${num(number)} / ${num(r.ids.length)} 题</div>
+ ${rec?`<span class="roundinfo">${chapters[(id%18)/6|0]}</span>`:switcher('mode',[['choose','选词填空'],['type','手动输入']],state.mode)}</div>
+ ${promptSection(r,id,q,rec)}
+ ${rec?feedback(r,q,rec):`<div class="row between submit"><button class="minor" data-act="pass">${ready(r,q)?'清空答案':'我还不会'}</button>
+ <button class="btn primary" data-act="submit" ${ready(r,q)?'':'disabled'}>提交答案${ic('ok')}</button></div>`}
+ </section>
+ <div class="center foot">${review?'<button data-act="book">返回错题本</button>':r.end?'离开页面仍会计时':'答对得星 · 答错自动收入错题本'}<span>·</span><button data-act="help">玩法说明</button></div>
+ </main>`
+}
+function rowReview(id,x,study){
+ const q=item(id);
+ return `<div class="reviewrow"><small>${levelName(id/18|0)}第 ${id%18+1} 题 · ${chapters[id%18/6|0]}</small>
+ <div class="row between"><p>${q.q.replaceAll('#',' ____ ')}</p>${study?`<button class="chip" data-act="one" data-n="${id}">重练</button>`:''}</div>
+ ${study?'':`<p class="wrong">${x&&!x.pass?'你的答案　'+x.raw.map(escapeText).join(' / '):x?'本题跳过':'未作答'}</p>
+ <p class="answerline">参考答案　${q.a.map(a=>a[0]).join(' / ')}</p><p class="hint">${q.tip}</p>`}</div>`
+}
+function bookScreen(){
+ const ids=state.wrong;
+ return `<main class="report wrap"><section class="paper reviewlist">
+ <div class="row between"><h1>错题本 · ${ids.length} 题</h1>${ids.length?'<button class="btn primary" data-act="all">全部重练</button>':''}</div>
+ ${ids.length?'<p class="hint" style="margin-bottom:16px">答对后自动移出，不改变原卷得分。</p>'+ids.map(id=>rowReview(id,null,true)).join(''):`<div class="empty">${ic('star')}<h2>目前没有错题</h2><p>答错、跳过或超时未答的题目会出现在这里。</p><button class="btn primary" style="margin:auto" data-act="home">返回星球地图</button></div>`}
+ </section>${footer()}</main>`
+}
+function results(r){
+ const total=r.ids.length,stars=value(r),missed=r.ids.filter((_,i)=>!r.records[i]?.ok);
+ let combo=0,best=0;r.records.forEach(x=>{combo=x.ok?combo+1:0;best=Math.max(best,combo)});
+ const perfect=stars===total,review=r.n<0,unanswered=total-r.records.length;
+ const title=r.expired?'时间到！':perfect?(review?'全部答对！':state.best.every(v=>v===18)?'四关满星，集齐 72 颗星！':'满星通关！'):review?'重练完成':'抵达'+names[r.n]+'！';
+ return `<main class="report wrap"><section class="paper pop">
+ <div class="report-title"><p class="eyebrow">${review?'错题重练':levelName(r.n)+(r.end?' · 限时挑战':' · 自由练习')}</p>
+ <h1>${title}</h1><div class="center bigscore">${ic('star')}${stars} <small>/ ${total}</small></div>
+ <p class="roundinfo">答对 ${stars} 题 · 最长连击 ${best} 题${unanswered?' · 未提交 '+unanswered+' 题':''}</p></div>
+ ${review?'':`<div class="breakdown">${repeat(3,k=>`<div>${chapters[k]}<b>${r.records.slice(k*6,k*6+6).filter(x=>x.ok).length} / 6</b></div>`)}</div>`}
+ <div class="reportbuttons">
+ ${missed.length?`<button class="btn primary" data-act="retry">${ic('redo')}重练错题 (${missed.length})</button>`:''}
+ ${!review&&r.n<3?`<button class="btn ${perfect?'primary':'purple'}" data-act="level" data-n="${r.n+1}">下一关${ic('arrow')}</button>`:`<button class="btn purple" data-act="home">返回地图</button>`}
+ ${!review?`<button class="btn softbtn" data-act="again">${state.timed===!!r.end?'再玩本关':state.timed?'改玩限时挑战':'改为自由练习'}</button>`:state.wrong.length?'<button class="btn softbtn" data-act="book">查看错题本</button>':''}
+ </div>
+ ${missed.length?`<details class="missed"><summary>查看本轮错题和解析（${missed.length}）</summary>${r.ids.map((id,i)=>r.records[i]?.ok?'':rowReview(id,r.records[i],false)).join('')}</details>`:''}
+ </section>${footer()}</main>`
+}
+function render(){
+ expire();const r=current();
+ app.innerHTML=head()+(state.focus==='home'?homeScreen():state.focus==='book'?bookScreen():r?.finished?results(r):playing(r));
+ save();warn()
+}
+function pick(index){
+ const r=current();if(!r||r.finished||r.records[r.pos]||state.mode!=='choose')return;
+ const v=r.options[r.slot]?.[index];if(v===undefined)return;
+ r.draft[r.slot]=v;const other=r.options.findIndex((_,i)=>!r.draft[i]);if(other>=0)r.slot=other;
+ render()
+}
+document.addEventListener('input',e=>{
+ if(!e.target.matches('input.blank'))return;
+ const r=current();r.draft[+e.target.dataset.i]=e.target.value;r.slot=+e.target.dataset.i;
+ const done=ready(r,item(r.ids[r.pos]));$('[data-act="submit"]').disabled=!done;$('[data-act="pass"]').textContent=done?'清空答案':'我还不会';save()
+});
+document.addEventListener('focusin',e=>{if(e.target.matches('input.blank'))current().slot=+e.target.dataset.i});
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-act]');if(!btn||btn.disabled)return;
+ const {act,v}=btn.dataset,n=Number(btn.dataset.n),r=current();
+ if(dlg.open)dlg.close();
+ switch(act){
+ case 'help':help();break;
+ case 'sound':state.sound=!state.sound;if(state.sound)sound(true);render();break;
+ case 'home':go('home');break;
+ case 'book':go('book');break;
+ case 'timing':state.timed=v==='timed';render();break;
+ case 'level':chooseLevel(n);break;
+ case 'resume':state.timed=!!state.runs[n].end;go(n);break;
+ case 'new':launch(n);break;
+ case 'again':launch(r.n);break;
+ case 'mode':if(state.mode!==v){state.mode=v;r.draft=[];r.slot=0;render();if(v==='type')$('input.blank')?.focus()}break;
+ case 'slot':r.slot=n;render();break;
+ case 'pick':pick(n);break;
+ case 'key':{
+ const input=$$('input.blank')[r.slot],i=input.selectionStart,j=input.selectionEnd;
+ if(v==='DEL')input.setRangeText('',i===j?Math.max(i-1,0):i,j,'end');
+ else if(input.value.length<52)input.setRangeText(v,i,j,'end');
+ input.dispatchEvent(new Event('input',{bubbles:true}));break
+ }
+ case 'pass':if(ready(r,item(r.ids[r.pos]))){r.draft=[];r.slot=0;render()}else submit(true);break;
+ case 'submit':submit();break;
+ case 'next':next();break;
+ case 'one':startReview([n]);break;
+ case 'all':startReview(state.wrong);break;
+ case 'retry':startReview(r.ids.filter((_,i)=>!r.records[i]?.ok));break;
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(dlg.open||e.repeat||e.isComposing||e.keyCode===229||e.altKey||e.ctrlKey||e.metaKey)return;
+ const r=current();if(!r||r.finished)return;
+ if(e.key==='Enter'){
+ if(e.target.closest('button'))return;
+ e.preventDefault();
+ if(r.records[r.pos]){next();return}
+ const nextBlank=$$('input.blank').find(input=>!input.value.trim());
+ if(nextBlank)nextBlank.focus();else submit()
+ }else if(state.mode==='choose'&&/^[a-d]$/i.test(e.key)){e.preventDefault();pick('abcd'.indexOf(e.key.toLowerCase()))}
+});
+function tick(){
+ const r=current(),active=r&&!r.finished;if(expire()&&(!r||active&&r.finished)){if(dlg.open&&r)dlg.close();render();return}
+ const timer=$('#timer');if(!timer||!r)return;
+ timer.textContent=clockText(r);timer.parentElement.classList.toggle('low',r.end-Date.now()<30000)
+}
+document.addEventListener('visibilitychange',tick);window.addEventListener('pageshow',tick);setInterval(tick,300);
+try{render()}catch{state=initial();memory=false;render()}
+</script></body></html>
